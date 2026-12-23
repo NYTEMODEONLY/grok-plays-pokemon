@@ -1,7 +1,7 @@
 pyboy==2.6.0
 flask==2.3.3
 flask-socketio==5.3.6
-eventlet==0.33.3
+eventlet==0.40.3
 pillow==10.0.0
 numpy==1.24.3
 requests==2.31.0
